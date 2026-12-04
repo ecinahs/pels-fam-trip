@@ -85,9 +85,9 @@ header{display:flex;flex-direction:column;gap:10px}
 .k-x1{--coat:#C9773A;--ear:#3B2A20;--belly:#F5E2C9;--perk:1;--flop:0;--patch:1;--band:var(--accent)}
 .k-x2{--coat:#7A5A44;--ear:#4A3426;--belly:#E7D3BE;--perk:0;--flop:1;--patch:0;--band:var(--accent)}
 .girl{position:relative;overflow:hidden}
-.girl .kit{position:absolute;right:-8px;bottom:-10px;width:70px;height:70px;opacity:.95}
+.girl .kit{position:absolute;right:6px;top:6px;width:50px;height:50px;transform:rotate(-8deg)}
 .girl .row,.girl .pill{position:relative;z-index:1}
-.girl .row{margin-right:40px}
+.girl .name{margin-right:46px}
 .sky{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
 .sky svg{position:absolute;width:var(--s,46px);height:var(--s,46px);opacity:.16;transform:rotate(var(--r,0deg))}
 .wrap{position:relative;z-index:1}
@@ -248,6 +248,50 @@ tr.isPaid .item{text-decoration:line-through;text-decoration-color:var(--muted)}
     <ellipse cx="60" cy="69.5" rx="3.4" ry="3" fill="#F2808F"/>
     <path d="M37 76 Q60 84 83 76 L60 96 Z" fill="var(--band)"/>
     <circle cx="52" cy="82" r="1.6" fill="#FFFFFF" opacity=".8"/><circle cx="66" cy="83" r="1.6" fill="#FFFFFF" opacity=".8"/><circle cx="60" cy="89" r="1.6" fill="#FFFFFF" opacity=".8"/>
+  </symbol>
+  <!-- dog things for the name cards; main colour = the person's colour (--gc) -->
+  <symbol id="it-baba" viewBox="0 0 120 120"><!-- bone -->
+    <g transform="rotate(-28 60 60)">
+      <g fill="var(--gc)"><rect x="28" y="48" width="64" height="24" rx="8"/><circle cx="28" cy="47" r="15"/><circle cx="28" cy="73" r="15"/><circle cx="92" cy="47" r="15"/><circle cx="92" cy="73" r="15"/></g>
+      <g fill="#FBF1DF"><rect x="30" y="52" width="60" height="16" rx="5"/><circle cx="28" cy="47" r="11"/><circle cx="28" cy="73" r="11"/><circle cx="92" cy="47" r="11"/><circle cx="92" cy="73" r="11"/></g>
+    </g>
+  </symbol>
+  <symbol id="it-mama" viewBox="0 0 120 120"><!-- food bowl with kibble -->
+    <ellipse cx="60" cy="58" rx="40" ry="9" fill="#5A3B22"/>
+    <g fill="#A8652F"><circle cx="40" cy="54" r="6"/><circle cx="52" cy="50" r="6.5"/><circle cx="65" cy="49" r="6"/><circle cx="78" cy="53" r="6"/><circle cx="58" cy="56" r="5.5"/><circle cx="46" cy="57" r="5"/><circle cx="72" cy="57" r="5"/></g>
+    <g fill="#C98448"><circle cx="50" cy="48" r="2"/><circle cx="64" cy="47" r="2"/><circle cx="77" cy="51" r="1.8"/></g>
+    <path d="M18 60 Q60 72 102 60 L92 98 Q60 108 28 98 Z" fill="var(--gc)"/>
+    <path d="M18 60 Q60 72 102 60" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="3"/>
+    <g fill="#FFFFFF" opacity=".9"><ellipse cx="60" cy="88" rx="7" ry="5.5"/><circle cx="51" cy="80" r="3"/><circle cx="57" cy="76.5" r="3"/><circle cx="63" cy="76.5" r="3"/><circle cx="69" cy="80" r="3"/></g>
+  </symbol>
+  <symbol id="it-jiujiu" viewBox="0 0 120 120"><!-- tennis ball -->
+    <circle cx="60" cy="60" r="38" fill="#D3E14B"/>
+    <circle cx="60" cy="60" r="38" fill="none" stroke="var(--gc)" stroke-width="4"/>
+    <path d="M28 38 Q52 60 28 84 M92 38 Q68 60 92 84" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="46" cy="44" rx="8" ry="5" fill="#FFFFFF" opacity=".35" transform="rotate(-30 46 44)"/>
+  </symbol>
+  <symbol id="it-jiumu" viewBox="0 0 120 120"><!-- collar with tag -->
+    <ellipse cx="60" cy="44" rx="40" ry="17" fill="none" stroke="var(--gc)" stroke-width="12"/>
+    <g fill="#F2C14E"><circle cx="24" cy="48" r="3"/><circle cx="38" cy="58" r="3"/><circle cx="82" cy="58" r="3"/><circle cx="96" cy="48" r="3"/></g>
+    <circle cx="60" cy="66" r="6" fill="none" stroke="#C9973A" stroke-width="3"/>
+    <circle cx="60" cy="88" r="17" fill="#E9A23B"/><circle cx="60" cy="88" r="17" fill="none" stroke="#C9973A" stroke-width="3"/>
+    <g fill="#8A5A1C"><ellipse cx="60" cy="93" rx="6" ry="4.5"/><circle cx="52.5" cy="86" r="2.6"/><circle cx="57.5" cy="82.5" r="2.6"/><circle cx="62.5" cy="82.5" r="2.6"/><circle cx="67.5" cy="86" r="2.6"/></g>
+  </symbol>
+  <symbol id="it-peili" viewBox="0 0 120 120"><!-- dog house -->
+    <rect x="28" y="54" width="64" height="50" rx="4" fill="#F0D2A4"/>
+    <path d="M28 66 h64 M28 78 h64 M28 90 h64" stroke="#D9B47D" stroke-width="2"/>
+    <path d="M16 60 L60 22 L104 60" fill="none" stroke="var(--gc)" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M45 104 V86 a15 15 0 0 1 30 0 V104 Z" fill="#3A2716"/>
+    <path d="M60 50 l-6 -6 a3.6 3.6 0 0 1 6 -3.8 a3.6 3.6 0 0 1 6 3.8 Z" fill="var(--gc)"/>
+  </symbol>
+  <symbol id="it-ervin" viewBox="0 0 120 120"><!-- frisbee -->
+    <g transform="rotate(-16 60 62)">
+      <ellipse cx="60" cy="66" rx="44" ry="18" fill="var(--gc)"/>
+      <ellipse cx="60" cy="62" rx="44" ry="18" fill="var(--gc)"/>
+      <ellipse cx="60" cy="62" rx="44" ry="18" fill="#FFFFFF" opacity=".18"/>
+      <ellipse cx="60" cy="61" rx="27" ry="10" fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="3"/>
+    </g>
+    <path d="M14 34 h16 M8 44 h14 M18 24 h10" stroke="var(--gc)" stroke-width="4" stroke-linecap="round" opacity=".5"/>
   </symbol>
 </svg>
 
@@ -461,7 +505,7 @@ function render(){
   $("girls").innerHTML=GIRLS.map(g=>{
     const pills=["SGD","TWD"].map(c=>{const b=bal[c][g.id];return Math.abs(b)<0.005?"":b>0?`<span class="pill get">Gets back ${fmtCur(c,b)}</span>`:`<span class="pill owe">Owes ${fmtCur(c,-b)}</span>`;}).join("");
     const pill=pills||'<span class="pill even">All square</span>';
-    return `<article class="girl p-${g.id}"><svg class="kit k-${g.id}" aria-hidden="true"><use href="#kitten"/></svg><div class="name"><span class="dot">${g.name[0]}</span>${g.name}</div>
+    return `<article class="girl p-${g.id}"><svg class="kit thing" aria-hidden="true"><use href="#it-${g.id}"/></svg><div class="name"><span class="dot">${g.name[0]}</span>${g.name}</div>
       <div class="row"><span>Paid out</span><b class="num">${fmt(paid[g.id])}</b></div>
       <div class="row"><span>Their share</span><b class="num">${fmt(share[g.id])}</b></div>${pill}</article>`}).join("");
   const sc={SGD:settle(bal.SGD),TWD:settle(bal.TWD)};
