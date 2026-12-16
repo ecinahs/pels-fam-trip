@@ -383,7 +383,7 @@ tr.isPaid .item{text-decoration:line-through;text-decoration-color:var(--muted)}
     <div class="tablewrap">
       <table>
         <thead><tr>
-          <th>Item</th><th class="c-baba">爸爸</th><th class="c-mama">妈妈</th><th class="c-jiujiu">舅舅</th><th class="c-jiumu">舅母</th><th class="c-peili">珮俐</th><th class="c-ervin">Ervin</th><th>Total</th><th aria-label="Remove"></th>
+          <th>Item</th><th class="c-baba">阿姨</th><th class="c-mama">妈妈</th><th class="c-jiujiu">舅舅</th><th class="c-jiumu">舅母</th><th class="c-peili">珮俐</th><th class="c-ervin">智華</th><th>Total</th><th aria-label="Remove"></th>
         </tr></thead>
         <tbody id="rows"></tbody>
         <tfoot><tr id="foot"></tr></tfoot>
@@ -396,7 +396,7 @@ tr.isPaid .item{text-decoration:line-through;text-decoration-color:var(--muted)}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 
-const GIRLS=[{id:"baba",name:"爸爸"},{id:"mama",name:"妈妈"},{id:"jiujiu",name:"舅舅"},{id:"jiumu",name:"舅母"},{id:"peili",name:"珮俐"},{id:"ervin",name:"Ervin"}];
+const GIRLS=[{id:"baba",name:"阿姨"},{id:"mama",name:"妈妈"},{id:"jiujiu",name:"舅舅"},{id:"jiumu",name:"舅母"},{id:"peili",name:"珮俐"},{id:"ervin",name:"智華"}];
 const DEFAULT_RATE=24; // rough starting 1 SGD → TWD; change it in the rate box
 let state={rate:DEFAULT_RATE,expenses:[]};
 let show="SGD", cur="TWD", payer=null, split=new Set(GIRLS.map(g=>g.id));
